@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260415205720LV8BTZ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604152057208W9Z17</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Detectives económicos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Clara Cantos Ponce</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Un resumen del proyecto centrado en el análisis crítico de noticias y detección de fake news para 1.º de Bachillerato</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776273452222</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>50cdacad-be98-4d39-bab3-a1bf807119be</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y Descripción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y Descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y Descripción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>50cdacad-be98-4d39-bab3-a1bf807119be</odePageId>
+      <odeBlockId>block-1776275978451-22v31k6zg</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>50cdacad-be98-4d39-bab3-a1bf807119be</odePageId>
+          <odeBlockId>block-1776275978451-22v31k6zg</odeBlockId>
+          <odeIdeviceId>idevice-1776275978450-t6wdpb90j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<h4 style="text-align: center;">Detectives económicos</h4>
+<figure class="exe-figure position-center" style="width: 160px;"><img src="{{context_path}}/content/resources/detective-busca-pistas-lupa_1308-71623.avif" width="160" height="247" alt="" />
+<figcaption class="figcaption"><a href="Freepik" class="author" target="_blank" rel="noopener">Freepik</a>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" class="license" target="_blank" rel="noopener">CC0</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p><strong>Centro de interés:</strong> analizar de forma crítica y justificada noticias económicas publicadas en portales digitales y detectar “fake news”, aprendiendo a interpretar correctamente la información.</p>
+<p><strong> Nivel: </strong>1º Bachillerato</p>
+<p><strong>Temporalización</strong>: 4 sesiones</p>
+<p><strong>Materia: </strong>está dirigido a Economía y Emprendimiento, pero podría ser realizada en coordinación con Lengua</p>
+<p><strong>Idioma: </strong>castellano</p>
+<p><strong>Descripción:</strong> trabajando en parejas, el alumnado deberá en primer lugar, buscar noticias económicas e investigar si la información que se presenta en el medio digital o red social es del todo cierta, desde el punto de vista económico. Para ello, deberán: interpretar datos económicos básicos, conocer las políticas económicas, detectar información sesgada y contrastar la información. El producto final será una infografía donde se recoja el titular y la información incorrecta y se explique cuáles son los datos correctos.</p>
+<p>Se trata de tomar soltura con los ordenadores del centro, aprender a manejar diferentes programas como Word o Canva y aprender a buscar información fiable, todo ello, apoyado en un compañero o compañera. La idea es que también aprendan a tener pensamiento crítico y autónomo.</p>
+<p><a href="https://docs.google.com/document/d/1n9JQJif2s9we8nTRLTmVXqiqTY9NDxIhaS0mJeXaXY4/edit?usp=sharing" title="" onclick="window.open(this.href,'eXeLearningPopup','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;">https://docs.google.com/document/d/1n9JQJif2s9we8nTRLTmVXqiqTY9NDxIhaS0mJeXaXY4/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776275978450-t6wdpb90j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<h4 style=\"text-align: center;\">Detectives económicos</h4>\n<figure class=\"exe-figure position-center\" style=\"width: 160px;\"><img src=\"{{context_path}}/content/resources/detective-busca-pistas-lupa_1308-71623.avif\" width=\"160\" height=\"247\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"Freepik\" class=\"author\" target=\"_blank\" rel=\"noopener\">Freepik</a>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC0</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p><strong>Centro de interés:</strong> analizar de forma crítica y justificada noticias económicas publicadas en portales digitales y detectar “fake news”, aprendiendo a interpretar correctamente la información.</p>\n<p><strong> Nivel: </strong>1º Bachillerato</p>\n<p><strong>Temporalización</strong>: 4 sesiones</p>\n<p><strong>Materia: </strong>está dirigido a Economía y Emprendimiento, pero podría ser realizada en coordinación con Lengua</p>\n<p><strong>Idioma: </strong>castellano</p>\n<p><strong>Descripción:</strong> trabajando en parejas, el alumnado deberá en primer lugar, buscar noticias económicas e investigar si la información que se presenta en el medio digital o red social es del todo cierta, desde el punto de vista económico. Para ello, deberán: interpretar datos económicos básicos, conocer las políticas económicas, detectar información sesgada y contrastar la información. El producto final será una infografía donde se recoja el titular y la información incorrecta y se explique cuáles son los datos correctos.</p>\n<p>Se trata de tomar soltura con los ordenadores del centro, aprender a manejar diferentes programas como Word o Canva y aprender a buscar información fiable, todo ello, apoyado en un compañero o compañera. La idea es que también aprendan a tener pensamiento crítico y autónomo.</p>\n<p><a href=\"https://docs.google.com/document/d/1n9JQJif2s9we8nTRLTmVXqiqTY9NDxIhaS0mJeXaXY4/edit?usp=sharing\" title=\"\" onclick=\"window.open(this.href,'eXeLearningPopup','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;\">https://docs.google.com/document/d/1n9JQJif2s9we8nTRLTmVXqiqTY9NDxIhaS0mJeXaXY4/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776275968246-1up67sz1u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de Datos y Seguridad</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de Datos y Seguridad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776275968246-1up67sz1u</odePageId>
+      <odeBlockId>block-1776276328883-raoi0ptqf</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776275968246-1up67sz1u</odePageId>
+          <odeBlockId>block-1776276328883-raoi0ptqf</odeBlockId>
+          <odeIdeviceId>idevice-1776276328878-fq9ar5kt2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/Information  Education Flyer in Green Blue Friendly Professional Style.png" width="1366" height="1932" alt="" />
+<figcaption class="figcaption"><a href="https://canva.link/d5sk6vpnln3p5vn" class="author" target="_blank" rel="noopener">Clara Cantos Ponce</a>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776276328878-fq9ar5kt2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/Information  Education Flyer in Green Blue Friendly Professional Style.png\" width=\"1366\" height=\"1932\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://canva.link/d5sk6vpnln3p5vn\" class=\"author\" target=\"_blank\" rel=\"noopener\">Clara Cantos Ponce</a>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776276793831-f226f640z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas y Producto Final </pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas y Producto Final </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776276793831-f226f640z</odePageId>
+      <odeBlockId>block-1776276795812-e3mtqqll2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776276793831-f226f640z</odePageId>
+          <odeBlockId>block-1776276795812-e3mtqqll2</odeBlockId>
+          <odeIdeviceId>idevice-1776276795811-0oasug004</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3 style="text-align: center;">Herramientas para el producto final</h3>
+<figure class="exe-figure position-center" style="width: 239px;"><img src="{{context_path}}/content/resources/images.jpg" width="239" height="211" alt="" />
+<figcaption class="figcaption"><span class="author">FreePik</span>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" class="license" target="_blank" rel="noopener">CC0</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p style="text-align: justify;">La situación de aprendizaje está centrada en un análisis crítico de noticias económicas y la detección de "fake news", principalmente el producto final será realizado con Canva.</p>
+<p style="text-align: justify;">Canva permite diseñar de forma visual y llamativa infografías. El objetivo es conseguir que se sintetice toda la información económica aprendida con la situación de aprendizaje y que esta llegue al resto de compañeros de manera clara.</p>
+<p style="text-align: justify;">La elección se justifica principalmente en su gran versatilidad, es una herramienta principalmente gratuita en la que permite integrar gráficos, iconos y otros elementos junto con plantillas prediseñadas facilitando el trabajo e imagen final. Además, permite que se trabaje sobre ellas por varias personas a la vez, facilitando así el trabajo en equipo.</p>
+<p style="text-align: justify;">Asimismo, se usará Google Docs para organizar la información previamente y estructurando el contenido que finalmente vaya en el infografía. Esta herramienta es también gratuita y permite el acceso compartido. Para acceder a Canva como a Google Docs, los estudiantes usarán el correo corporativo de los institutos públicos andaluces.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776276795811-0oasug004","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3 style=\"text-align: center;\">Herramientas para el producto final</h3>\n<figure class=\"exe-figure position-center\" style=\"width: 239px;\"><img src=\"{{context_path}}/content/resources/images.jpg\" width=\"239\" height=\"211\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">FreePik</span>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC0</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p style=\"text-align: justify;\">La situación de aprendizaje está centrada en un análisis crítico de noticias económicas y la detección de \"fake news\", principalmente el producto final será realizado con Canva.</p>\n<p style=\"text-align: justify;\">Canva permite diseñar de forma visual y llamativa infografías. El objetivo es conseguir que se sintetice toda la información económica aprendida con la situación de aprendizaje y que esta llegue al resto de compañeros de manera clara.</p>\n<p style=\"text-align: justify;\">La elección se justifica principalmente en su gran versatilidad, es una herramienta principalmente gratuita en la que permite integrar gráficos, iconos y otros elementos junto con plantillas prediseñadas facilitando el trabajo e imagen final. Además, permite que se trabaje sobre ellas por varias personas a la vez, facilitando así el trabajo en equipo.</p>\n<p style=\"text-align: justify;\">Asimismo, se usará Google Docs para organizar la información previamente y estructurando el contenido que finalmente vaya en el infografía. Esta herramienta es también gratuita y permite el acceso compartido. Para acceder a Canva como a Google Docs, los estudiantes usarán el correo corporativo de los institutos públicos andaluces.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776277589791-0jnu66upe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776277589791-0jnu66upe</odePageId>
+      <odeBlockId>block-1776277603488-idiaevvju</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776277589791-0jnu66upe</odePageId>
+          <odeBlockId>block-1776277603488-idiaevvju</odeBlockId>
+          <odeIdeviceId>idevice-1776277603487-qk33o2l1h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace encontraréis los recursos necesarios para que el alumnado realice su tarea:</p>
+<p><a href="https://padlet.com/claracantos9/fake-news-en-econom-a-mtyawifm4xm5gy9q" title="" onclick="window.open(this.href,'eXeLearningPopup','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;">https://padlet.com/claracantos9/fake-news-en-econom-a-mtyawifm4xm5gy9q</a></p>
+<p>Asimismo, adjunto Symbaloo con las herramientas que uso en mi día a día como docente: <a href="https://www.symbaloo.com/shared/AAAABnNYi3cAA42ADtFdRg==" title="" onclick="window.open(this.href,'eXeLearningPopup','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;">https://www.symbaloo.com/shared/AAAABnNYi3cAA42ADtFdRg==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776277603487-qk33o2l1h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace encontraréis los recursos necesarios para que el alumnado realice su tarea:</p>\n<p><a href=\"https://padlet.com/claracantos9/fake-news-en-econom-a-mtyawifm4xm5gy9q\" title=\"\" onclick=\"window.open(this.href,'eXeLearningPopup','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;\">https://padlet.com/claracantos9/fake-news-en-econom-a-mtyawifm4xm5gy9q</a></p>\n<p>Asimismo, adjunto Symbaloo con las herramientas que uso en mi día a día como docente: <a href=\"https://www.symbaloo.com/shared/AAAABnNYi3cAA42ADtFdRg==\" title=\"\" onclick=\"window.open(this.href,'eXeLearningPopup','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;\">https://www.symbaloo.com/shared/AAAABnNYi3cAA42ADtFdRg==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776277824974-dla3ktej1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Planificación y Línea Temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planificación y Línea Temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776277824974-dla3ktej1</odePageId>
+      <odeBlockId>block-1776277892903-krgebf4dy</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776277824974-dla3ktej1</odePageId>
+          <odeBlockId>block-1776277892903-krgebf4dy</odeBlockId>
+          <odeIdeviceId>idevice-1776277892901-rjfk28x8d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/Presentación de Gráficos Visuales Líneas de Tiempo Moderna Infográfica Multicolor.png" width="1366" height="768" alt="" />
+<figcaption class="figcaption"><a href="https://canva.link/g1j1p73261ajgev" class="author" target="_blank" rel="noopener">Clara Cantos Ponce</a>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776277892901-rjfk28x8d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/Presentación de Gráficos Visuales Líneas de Tiempo Moderna Infográfica Multicolor.png\" width=\"1366\" height=\"768\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://canva.link/g1j1p73261ajgev\" class=\"author\" target=\"_blank\" rel=\"noopener\">Clara Cantos Ponce</a>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776278019635-ouxmdkdyw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776278019635-ouxmdkdyw</odePageId>
+      <odeBlockId>block-1776278076406-apvv159nj</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776278019635-ouxmdkdyw</odePageId>
+          <odeBlockId>block-1776278076406-apvv159nj</odeBlockId>
+          <odeIdeviceId>idevice-1776278076403-dk9j5415o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Dentro de esta situación de aprendizaje, propongo dos instrumentos de evaluación: una rúbrica para evaluar la infografía final y un portfolio.</p>
+<h5 style="text-align: justify;">- Rúbrica de evaluación del producto final</h5>
+<p style="text-align: justify;">La rúbrica trata de evaluar tanto el contenido como la forma de la infografía. Dará una calificación por tanto al criterio de evaluación 6.2. y valorará en concreto lo realizado en la sesión 4.</p>
+<figure class="exe-figure position-center" style="width: 547px;"><img src="{{context_path}}/content/resources/mceclip0.png" width="547" height="394" alt="" />
+<figcaption class="figcaption"><span class="author">Clara Cantos Ponce</span>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p style="text-align: justify;"><br /> </p>
+<p style="text-align: justify;">En este instrumento creo que el alumnado obtendrá una alta calificación, ya que Canva es realmente muy intuitivo, no obstante, sí que creo que les será más complejo tener una paleta de colores adecuada y escoger los datos necesarios para no comprometer el formato de una infografía.</p>
+<h5 style="text-align: justify;">- Portfolio Digital</h5>
+<p style="text-align: justify;">Durante la realización de la situación de aprendizaje, los estudiantes deberán ir volcando lo que realizan en cada sesión previo a la infografía en Google Docs, los datos, noticias y fuentes utilizadas. Es una forma de no evaluar únicamente el producto final, sino el proceso realizado durante toda la situación de aprendizaje. Por tanto, evaluará los criterios 6.1, 3.3 y 6.2, los criterios correspondientes a las sesiones 1, 2 y 3. </p>
+<p style="text-align: justify;">Deberá contener:</p>
+<p style="text-align: justify;">1. Enlace a la noticia original detectada<br />2. Los datos, teorías e información que se utilizará para contrastar la noticia.<br />3. Las fuentes de información con las que se contrasta la información sesgada de la noticia elegida.<br />4. Resumen de todo lo anterior para que aparezca en la infografía.</p>
+<p style="text-align: justify;">Con este instrumento, haré hincapié en clase de que los estudiantes se aseguren de que los datos y fuentes sean adecuados, ya que generalmente, el aspecto que más se les dificulta es encontrar información fiable y contrastada. </p>
+<p style="text-align: justify;">Asimismo, si hubiese algún problema con la conexión a internet se prevé que acudan durante la situación de aprendizaje con un USB para guardar copias y acceder a ellas en caso de no poder usar el documento de Google Docs por falta de internet. Además, la docente valorará el trabajo en equipo, para ello, el documento deberá ser compartido con esta, para poder acceder a las aportaciones que ha realizado cada miembro de la pareja.</p>
+<p style="text-align: justify;"><a href="https://docs.google.com/document/d/1c-dArjjH2K5Y3jjC0OwbhjWdNeCFCocGXbVylxch5Pk/edit?usp=sharing">https://docs.google.com/document/d/1c-dArjjH2K5Y3jjC0OwbhjWdNeCFCocGXbVylxch5Pk/edit?usp=sharing</a></p>
+<p style="text-align: justify;"><a href="https://docs.google.com/document/d/1iy3JG6VX1NjFEkvsCKU91Ls6_3dEJqAxnwijKkbkOj4/edit?usp=sharing">https://docs.google.com/document/d/1iy3JG6VX1NjFEkvsCKU91Ls6_3dEJqAxnwijKkbkOj4/edit?usp=sharing</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776278076403-dk9j5415o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Dentro de esta situación de aprendizaje, propongo dos instrumentos de evaluación: una rúbrica para evaluar la infografía final y un portfolio.</p>\n<h5 style=\"text-align: justify;\">- Rúbrica de evaluación del producto final</h5>\n<p style=\"text-align: justify;\">La rúbrica trata de evaluar tanto el contenido como la forma de la infografía. Dará una calificación por tanto al criterio de evaluación 6.2. y valorará en concreto lo realizado en la sesión 4.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 547px;\"><img src=\"{{context_path}}/content/resources/mceclip0.png\" width=\"547\" height=\"394\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Clara Cantos Ponce</span>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p style=\"text-align: justify;\"><br /> </p>\n<p style=\"text-align: justify;\">En este instrumento creo que el alumnado obtendrá una alta calificación, ya que Canva es realmente muy intuitivo, no obstante, sí que creo que les será más complejo tener una paleta de colores adecuada y escoger los datos necesarios para no comprometer el formato de una infografía.</p>\n<h5 style=\"text-align: justify;\">- Portfolio Digital</h5>\n<p style=\"text-align: justify;\">Durante la realización de la situación de aprendizaje, los estudiantes deberán ir volcando lo que realizan en cada sesión previo a la infografía en Google Docs, los datos, noticias y fuentes utilizadas. Es una forma de no evaluar únicamente el producto final, sino el proceso realizado durante toda la situación de aprendizaje. Por tanto, evaluará los criterios 6.1, 3.3 y 6.2, los criterios correspondientes a las sesiones 1, 2 y 3. </p>\n<p style=\"text-align: justify;\">Deberá contener:</p>\n<p style=\"text-align: justify;\">1. Enlace a la noticia original detectada<br />2. Los datos, teorías e información que se utilizará para contrastar la noticia.<br />3. Las fuentes de información con las que se contrasta la información sesgada de la noticia elegida.<br />4. Resumen de todo lo anterior para que aparezca en la infografía.</p>\n<p style=\"text-align: justify;\">Con este instrumento, haré hincapié en clase de que los estudiantes se aseguren de que los datos y fuentes sean adecuados, ya que generalmente, el aspecto que más se les dificulta es encontrar información fiable y contrastada. </p>\n<p style=\"text-align: justify;\">Asimismo, si hubiese algún problema con la conexión a internet se prevé que acudan durante la situación de aprendizaje con un USB para guardar copias y acceder a ellas en caso de no poder usar el documento de Google Docs por falta de internet. Además, la docente valorará el trabajo en equipo, para ello, el documento deberá ser compartido con esta, para poder acceder a las aportaciones que ha realizado cada miembro de la pareja.</p>\n<p style=\"text-align: justify;\"><a href=\"https://docs.google.com/document/d/1c-dArjjH2K5Y3jjC0OwbhjWdNeCFCocGXbVylxch5Pk/edit?usp=sharing\">https://docs.google.com/document/d/1c-dArjjH2K5Y3jjC0OwbhjWdNeCFCocGXbVylxch5Pk/edit?usp=sharing</a></p>\n<p style=\"text-align: justify;\"><a href=\"https://docs.google.com/document/d/1iy3JG6VX1NjFEkvsCKU91Ls6_3dEJqAxnwijKkbkOj4/edit?usp=sharing\">https://docs.google.com/document/d/1iy3JG6VX1NjFEkvsCKU91Ls6_3dEJqAxnwijKkbkOj4/edit?usp=sharing</a> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776278029411-jievh0r0t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776278029411-jievh0r0t</odePageId>
+      <odeBlockId>block-1776278520553-9mbhh7xxp</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776278029411-jievh0r0t</odePageId>
+          <odeBlockId>block-1776278520553-9mbhh7xxp</odeBlockId>
+          <odeIdeviceId>idevice-1776278520552-ryazyo2wm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace, encontrarás una relación de las tareas y los criterios de evaluación junto a una recomendación ante problemas tecnológicos:</p>
+<p><a href="https://docs.google.com/document/d/14d2F1553uoq2D_Mopzg5XQsN4WfVIQPh5ON4maG12Ns/edit?usp=sharing" title="" onclick="window.open(this.href,'eXeLearningPopup','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;">https://docs.google.com/document/d/14d2F1553uoq2D_Mopzg5XQsN4WfVIQPh5ON4maG12Ns/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776278520552-ryazyo2wm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace, encontrarás una relación de las tareas y los criterios de evaluación junto a una recomendación ante problemas tecnológicos:</p>\n<p><a href=\"https://docs.google.com/document/d/14d2F1553uoq2D_Mopzg5XQsN4WfVIQPh5ON4maG12Ns/edit?usp=sharing\" title=\"\" onclick=\"window.open(this.href,'eXeLearningPopup','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;\">https://docs.google.com/document/d/14d2F1553uoq2D_Mopzg5XQsN4WfVIQPh5ON4maG12Ns/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776277449390-vvicf2s8n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776277449390-vvicf2s8n</odePageId>
+      <odeBlockId>block-1776277449391-s526doi87</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776277449390-vvicf2s8n</odePageId>
+          <odeBlockId>block-1776277449391-s526doi87</odeBlockId>
+          <odeIdeviceId>idevice-1776277449391-xqnj93v4e</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info" style="width: 100%; height: 188px;"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr style="height: 41px;">
+<th style="width: 17.6535%; height: 41px;">Título</th>
+<td class="mceNonEditable exe-prop-locked" style="width: 82.2003%; height: 41px;"><span class="exe-prop-title">Detectives económicos</span></td>
+</tr>
+<tr style="height: 65px;">
+<th style="width: 17.6535%; height: 65px;">Descripción</th>
+<td class="mceNonEditable exe-prop-locked" style="width: 82.2003%; height: 65px;">"Detectives económicos" es una situación de sprendizaje diseñada para la materia de Economía de 1.º de Bachillerato. El recurso guía al alumnado en un proceso de investigación para analizar de forma crítica noticias económicas en portales digitales, identificar información sesgada y detectar "fake news" mediante el contraste con fuentes estadísticas oficiales. El objetivo final es la creación de una infografía comparativa en Canva que sintetice el aprendizaje económico y fomente el pensamiento autónomo</td>
+</tr>
+<tr style="height: 41px;">
+<th style="width: 17.6535%; height: 41px;">Autoría</th>
+<td class="mceNonEditable exe-prop-locked" style="width: 82.2003%; height: 41px;"><span class="exe-prop-author">Clara Cantos Ponce</span></td>
+</tr>
+<tr style="height: 41px;">
+<th style="width: 17.6535%; height: 41px;">Licencia</th>
+<td class="mceNonEditable exe-prop-locked" style="width: 82.2003%; height: 41px;"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#2a9498;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
